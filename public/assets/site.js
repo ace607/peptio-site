@@ -1,6 +1,6 @@
 // App Store link. Leave empty until the app is live: every pill then reads "Coming soon on the App Store"
 // and points at #support. Set it to the App Store URL to switch every pill to "Free on the App Store".
-const APP_STORE_URL = '';
+const APP_STORE_URL = 'https://apps.apple.com/app/id6817102140';
 
 /* Peptio site: draws the decoration only (clay characters, phone frames, screen crops, the lime ribbon)
    and wires the App Store pills. All copy lives in the HTML and reads fine with this script off. */
