@@ -8,3 +8,6 @@
 
 /assets/screens/*
   Cache-Control: public, max-age=86400
+
+/assets/night/*
+  Cache-Control: public, max-age=86400
